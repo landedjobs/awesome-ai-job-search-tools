@@ -218,6 +218,7 @@ Free to run, and you control your data. Star counts are approximate as of Novemb
 - [autopilot-jobhunt](https://github.com/tarunlnmiit/autopilot-jobhunt) - Scans 130+ career pages nightly, scores roles against your resume and alerts you on Telegram. MIT, about 200 stars.
 - [JobNavigator](https://github.com/vesaias/JobNavigator) - Self-hosted scraping, scoring, tailoring, autofill and tracking. MIT, about 190 stars.
 - [DeepInterview](https://github.com/ngoanpv/DeepInterview) - Voice-first AI mock interviewer built from your CV and a job description. Apache-2.0, about 70 stars.
+- [OfferBuddy](https://github.com/nickhuuu/OfferBuddy) - Self-hosted technical interview coach that builds resume-based deep-dive questions, live coding rounds (Python, Java, C++, Go with differential-testing judge) and post-interview recording reviews via MCP, with a no-login interactive web demo at [nickhuuu.github.io/OfferBuddy](https://nickhuuu.github.io/OfferBuddy/). Free to self-host with your own OpenAI-compatible API key. MIT, about 13 stars. The online demo is frontend-only; full backend features require Docker and your own model key, and its UI and bundled question bank are primarily in Chinese.
 - [LinkedIn AI Auto Job Applier](https://github.com/GodsScion/Auto_job_applier_linkedIn) - Applies to LinkedIn Easy Apply jobs from your own account and browser. MIT, about 3k stars. This automates LinkedIn directly, which its User Agreement prohibits.
 
 ## Claude Code and agent job-search setups
