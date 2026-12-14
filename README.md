@@ -118,6 +118,7 @@ There is no standard ATS score. Each checker computes its own match rate, and ea
 - [Jobsolv](https://www.jobsolv.com) - Resume readiness score with prioritized fixes, no job post or account needed, plus AI-tailored resumes. Freemium, 3 tailored resumes a month free, $14.99 for a 7-day pass that does not auto-renew.
 - [ResumeMetric](https://resumemetric.com/) - Client-side ATS resume scanner and job-description keyword matcher that parses PDF/DOCX files locally in the browser with zero server uploads, alongside 25 ATS-friendly templates and 16 career calculators. Free, no account required.
 - [TopResume free review](https://topresume.com/resume-review) - A resume writer reviews your resume and sends feedback. Free review that leads into a paid writing service.
+- [Programmable Careers resume keyword checker](https://programmable.careers/tools/resume-keyword-checker) - Paste a job posting and your resume to see which of the posting's skills and phrases your resume already uses, which are missing, and your coverage. Runs in your browser with no AI, and nothing is stored or sent. Free, no account. Text paste only (no PDF or Word upload), and it is a plain keyword match, not a parse check.
 
 ## Cover letters and application answers
 
