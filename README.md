@@ -140,6 +140,7 @@ Applying early matters more than applying often. These find roles; set alerts so
 - [Jobright](https://jobright.ai) - AI job matches with alerts, tailored resumes, one-click autofill on major ATS platforms and alumni referral suggestions. Free plan available.
 - [Simplify](https://simplify.jobs) - Matches you with jobs, tailors your resume and tracks every application. Free core tools, Simplify+ paid.
 - [HiringCafe](https://hiring.cafe) - Job search engine across company career pages with detailed filters. Free.
+- [OpeningsFirst](https://openingsfirst.com) - Reads employers' own career sites in the US and India every day and finds matching new jobs from inside ChatGPT or Claude, then tailors your resume, finds who to email and tracks applications. It submits nothing without your say-so. Freemium, one free full run, then a membership from $29 for 3 months in the US that renews until cancelled. US and India only, and the newest apply links need the membership.
 - [Wellfound](https://wellfound.com) - Startup jobs with salary on the listing and equity on some. Free for candidates.
 - [Welcome to the Jungle](https://www.welcometothejungle.com/en/jobs) - Jobs with company profiles, formerly Otta. Free for candidates.
 - [Built In](https://builtin.com/jobs) - Tech and startup jobs by city and remote. Free.
