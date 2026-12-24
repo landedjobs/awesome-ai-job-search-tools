@@ -105,6 +105,7 @@ Build one honest master resume, then tailor it per role. Tailoring means using t
 - [WonsultingAI](https://www.wonsulting.com/wonsultingai) - Resume builder, cold email drafts and a job tracker from the Wonsulting career coaching company. Freemium, Premium $19.99 a month.
 - [Overleaf CV templates](https://www.overleaf.com/gallery/tagged/cv) - Gallery of LaTeX CV templates you can edit in the browser. Free for one-person editing.
 - [CareerBldr](https://careerbldr.com) - Tailors your resume to a specific job post, checks ATS fit and writes a matching cover letter. Paid, from $9 a month with a 3-day free trial. Focused only on resumes and cover letters, with no job board or auto-apply.
+- [mon-cv-ia.fr](https://mon-cv-ia.fr/) - French-language service that reviews a CV sentence by sentence, tailors it to a job posting and exports an ATS-readable PDF. Freemium: free review, ATS keyword score and template preview, watermark-free PDF from a one-time 9.90 EUR pack. Downside: the interface and output are in French only.
 
 ## ATS and keyword checkers
 
