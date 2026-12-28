@@ -200,6 +200,7 @@ Autofill saves typing and still leaves you to review and press submit. Keep exte
 - [Simplify Copilot](https://chromewebstore.google.com/detail/simplify-copilot-autofill/pbanhockgagggenencehbnadejlgchfc) - Autofills applications on 100,000+ company career sites, including Workday and Greenhouse forms, and saves each one to a tracker. Free.
 - [JobWizard](https://jobwizard.ai) - Chrome extension that autofills forms, drafts answers and cover letters, and scores your match to the description. Freemium, $19.99 for 30 days with no auto-renew.
 - [Huntr autofill](https://huntr.co/product/job-application-autofill) - Fills application forms in one click and saves each job's details to your Huntr board. Freemium.
+- [Cotton](https://www.heycotton.app/for/job-seekers) - Chrome extension that fills job applications from your CV one at a time, drafts cover letters and recruiter follow-ups, and helps rehearse interviews; you press Submit yourself. Freemium, 1,000 free credits once, then from $15 a month.
 
 ## Open source and self-hosted
 
