@@ -219,6 +219,7 @@ Free to run, and you control your data. Star counts are approximate as of Novemb
 - [JobNavigator](https://github.com/vesaias/JobNavigator) - Self-hosted scraping, scoring, tailoring, autofill and tracking. MIT, about 190 stars.
 - [DeepInterview](https://github.com/ngoanpv/DeepInterview) - Voice-first AI mock interviewer built from your CV and a job description. Apache-2.0, about 70 stars.
 - [LinkedIn AI Auto Job Applier](https://github.com/GodsScion/Auto_job_applier_linkedIn) - Applies to LinkedIn Easy Apply jobs from your own account and browser. MIT, about 3k stars. This automates LinkedIn directly, which its User Agreement prohibits.
+- [APOST](https://github.com/rhaiza93/APOST) - Windows app for 14 French job sites (France Travail, Apec, HelloWork, LinkedIn, Indeed and others): scores each ad against your CV, writes a letter and applies above a threshold you set. Interface in French. MIT, new project. It automates LinkedIn and Indeed, which their terms prohibit.
 
 ## Claude Code and agent job-search setups
 
